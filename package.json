@@ -4,9 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "predev": "node scripts/sync-video-assets.mjs",
     "dev": "vite --host 127.0.0.1",
-    "prebuild": "node scripts/sync-video-assets.mjs",
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1"
   },
